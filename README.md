@@ -1,14 +1,30 @@
-### MCP - Visual Studio Code version
+# MXEN2003 — ATmega2560 Embedded Systems Project
 
-This directory contains all that is needed to set up and get started with the visual studio code version of the microcontroller project.
+> **Academic Integrity Notice:** This is university coursework (MXEN2003 Microcontroller Project). Do not copy or submit any part of it. You may view it and reference it with proper attribution to Yasiru Fernando.
 
-To get started follow the directions below
- - Download a zip of the repository which will contain the code and libraries used during the project
- - Extract the zip to a location you will work from for the project
- - If Visual Studio **Code** is not installed on your device go to https://code.visualstudio.com/Download and install Visual Studio Code (note not Visual Studio)
- - Open Visual Studio Code and select the extensions tab on the left (ctrl + shift + x) and install all of these which are not already installed; PlatformIO IDE, C/C++, C/C++ extension Pack, Serial Monitor and CMake.
- - After extensions are installed restart Visual Studio Code
- - Select the PlatformIO tab on the left, select open project and select the mcp-vs folder which contains the platformio.ini file, it should end in "MCP_VS-main\MCP_VS-main\mcp-vs"
- - Inside explorer (ctrl + shift + r) select the platformio.ini file and change the upload port to the port assigned to your arduino
-   - This can be found by running "mode" in the terminal
- - Add code to the Controller.c or Robot.c files then click build or upload under the controller or robot tasks in the platformIO tab
+An embedded C **PlatformIO** project for the **ATmega2560** microcontroller (`megaatmega2560`), featuring modular hardware drivers (`src/`, `lib/`) for serial communication, ADC sampling, millisecond timing, and HD44780 LCD interfacing.
+
+---
+
+## Tech Stack
+
+- **MCU**: Microchip ATmega2560
+- **Language**: Embedded C (AVR-libc)
+- **Build System**: PlatformIO (VS Code)
+
+---
+
+## How to Build & Upload
+
+1. Open the project folder in **VS Code** with the **PlatformIO IDE** extension installed.
+2. Update the upload/monitor port in `platformio.ini` if needed (default `/dev/ttyACM0`, `115200` baud).
+3. Build and flash:
+   ```bash
+   pio run -t upload
+   ```
+
+---
+
+## License
+
+All Rights Reserved — see [LICENSE](LICENSE).
